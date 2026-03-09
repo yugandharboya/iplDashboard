@@ -1,0 +1,31 @@
+/* Write your CSS here */
+.team-matches-bg-container {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+  background-image: linear-gradient(to bottom, #d91c1f, #a4261d, #1e293b);
+  overflow-y: auto;
+}
+.team-matches-main-container {
+  display: flex;
+  flex-direction: column;
+  /* align-items: flex-start; */
+  gap: 20px;
+  width: 50%;
+  padding-top: 10px;
+}
+.team-Banner-Url {
+  height: 150px;
+  width: 100%;
+}
+.latest-matches-heading {
+  color: #ffffff;
+  font-family: 'Roboto';
+  margin: 0px;
+}
+.team-matches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
